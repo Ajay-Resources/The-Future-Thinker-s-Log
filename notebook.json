@@ -1,0 +1,21 @@
+{
+  "name": "The Future Thinker s Log",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "future",
+  "type": "knowledge-notebook",
+  "description": "Future trends, predictions, emerging opportunities, and scenario planning",
+  "tags": [
+    "notebook",
+    "knowledge",
+    "insights",
+    "future",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
